@@ -1,7 +1,7 @@
 url: https://app.threatvec.com/healthz
-status: up
-code: 200
-responseTime: 660
-lastUpdated: 2026-12-11T01:19:30.448Z
+status: down
+code: 502
+responseTime: 218
+lastUpdated: 2026-12-11T02:55:44.310Z
 startTime: 2026-05-03T19:47:55.037Z
 generator: Upptime <https://github.com/upptime/upptime>
