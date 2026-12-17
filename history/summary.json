@@ -4,10 +4,10 @@
     "url": "https://app.threatvec.com/healthz",
     "icon": "https://icons.duckduckgo.com/ip3/app.threatvec.com.ico",
     "slug": "threat-vec-platform",
-    "status": "up",
+    "status": "down",
     "uptime": "99.45%",
-    "uptimeDay": "79.36%",
-    "uptimeWeek": "82.32%",
+    "uptimeDay": "79.03%",
+    "uptimeWeek": "82.18%",
     "uptimeMonth": "95.90%",
     "uptimeYear": "99.45%",
     "time": 1776,
@@ -16,14 +16,14 @@
     "timeMonth": 909,
     "timeYear": 1776,
     "dailyMinutesDown": {
-      "2026-12-10": 169,
+      "2026-12-10": 154,
       "2026-12-11": 230,
       "2026-12-12": 152,
       "2026-12-13": 336,
       "2026-12-14": 254,
       "2026-12-15": 275,
       "2026-12-16": 314,
-      "2026-12-17": 45
+      "2026-12-17": 60
     }
   },
   {
@@ -31,9 +31,9 @@
     "url": "https://app.threatvec.com/status",
     "icon": "https://icons.duckduckgo.com/ip3/app.threatvec.com.ico",
     "slug": "threat-vec-dashboard",
-    "status": "up",
+    "status": "down",
     "uptime": "98.95%",
-    "uptimeDay": "97.18%",
+    "uptimeDay": "97.21%",
     "uptimeWeek": "96.35%",
     "uptimeMonth": "99.16%",
     "uptimeYear": "98.95%",
@@ -107,9 +107,9 @@
     "url": "https://app.threatvec.com/mcp/info",
     "icon": "https://icons.duckduckgo.com/ip3/app.threatvec.com.ico",
     "slug": "threat-vec-mcp-server",
-    "status": "up",
+    "status": "down",
     "uptime": "98.88%",
-    "uptimeDay": "97.85%",
+    "uptimeDay": "97.88%",
     "uptimeWeek": "96.92%",
     "uptimeMonth": "99.29%",
     "uptimeYear": "98.88%",
@@ -170,7 +170,7 @@
       "2026-12-14": 50,
       "2026-12-15": 48,
       "2026-12-16": 25,
-      "2026-12-17": 6
+      "2026-12-17": 5
     }
   },
   {
@@ -178,10 +178,10 @@
     "url": "https://app.threatvec.com/docs",
     "icon": "https://icons.duckduckgo.com/ip3/app.threatvec.com.ico",
     "slug": "threat-vec-api-docs",
-    "status": "up",
+    "status": "down",
     "uptime": "98.88%",
-    "uptimeDay": "98.53%",
-    "uptimeWeek": "97.49%",
+    "uptimeDay": "98.55%",
+    "uptimeWeek": "97.50%",
     "uptimeMonth": "99.42%",
     "uptimeYear": "98.88%",
     "time": 278,
@@ -240,7 +240,7 @@
       "2026-12-14": 41,
       "2026-12-15": 39,
       "2026-12-16": 20,
-      "2026-12-17": 1
+      "2026-12-17": 0
     }
   }
 ]
