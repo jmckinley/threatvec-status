@@ -4,25 +4,25 @@
     "url": "https://app.threatvec.com/healthz",
     "icon": "https://icons.duckduckgo.com/ip3/app.threatvec.com.ico",
     "slug": "threat-vec-platform",
-    "status": "up",
-    "uptime": "99.44%",
-    "uptimeDay": "78.91%",
-    "uptimeWeek": "81.65%",
-    "uptimeMonth": "95.78%",
-    "uptimeYear": "99.44%",
+    "status": "down",
+    "uptime": "99.45%",
+    "uptimeDay": "77.89%",
+    "uptimeWeek": "81.85%",
+    "uptimeMonth": "95.82%",
+    "uptimeYear": "99.45%",
     "time": 1738,
     "timeDay": 925,
-    "timeWeek": 908,
+    "timeWeek": 911,
     "timeMonth": 906,
     "timeYear": 1738,
     "dailyMinutesDown": {
-      "2026-12-13": 95,
+      "2026-12-13": 60,
       "2026-12-14": 254,
       "2026-12-15": 275,
       "2026-12-16": 314,
       "2026-12-17": 396,
       "2026-12-18": 371,
-      "2026-12-19": 122
+      "2026-12-19": 137
     }
   },
   {
@@ -30,9 +30,9 @@
     "url": "https://app.threatvec.com/status",
     "icon": "https://icons.duckduckgo.com/ip3/app.threatvec.com.ico",
     "slug": "threat-vec-dashboard",
-    "status": "up",
+    "status": "down",
     "uptime": "99.13%",
-    "uptimeDay": "94.31%",
+    "uptimeDay": "94.35%",
     "uptimeWeek": "94.42%",
     "uptimeMonth": "98.51%",
     "uptimeYear": "99.13%",
@@ -96,7 +96,7 @@
       "2026-12-16": 30,
       "2026-12-17": 120,
       "2026-12-18": 131,
-      "2026-12-19": 41
+      "2026-12-19": 40
     }
   },
   {
@@ -104,15 +104,15 @@
     "url": "https://app.threatvec.com/mcp/info",
     "icon": "https://icons.duckduckgo.com/ip3/app.threatvec.com.ico",
     "slug": "threat-vec-mcp-server",
-    "status": "up",
+    "status": "down",
     "uptime": "98.93%",
-    "uptimeDay": "95.66%",
+    "uptimeDay": "95.69%",
     "uptimeWeek": "95.38%",
-    "uptimeMonth": "98.75%",
+    "uptimeMonth": "98.76%",
     "uptimeYear": "98.93%",
     "time": 201,
     "timeDay": 176,
-    "timeWeek": 188,
+    "timeWeek": 189,
     "timeMonth": 206,
     "timeYear": 201,
     "dailyMinutesDown": {
@@ -166,7 +166,7 @@
       "2026-12-16": 25,
       "2026-12-17": 101,
       "2026-12-18": 108,
-      "2026-12-19": 32
+      "2026-12-19": 31
     }
   },
   {
@@ -174,15 +174,15 @@
     "url": "https://app.threatvec.com/docs",
     "icon": "https://icons.duckduckgo.com/ip3/app.threatvec.com.ico",
     "slug": "threat-vec-api-docs",
-    "status": "up",
+    "status": "down",
     "uptime": "98.97%",
-    "uptimeDay": "97.00%",
+    "uptimeDay": "97.04%",
     "uptimeWeek": "96.34%",
     "uptimeMonth": "99.00%",
     "uptimeYear": "98.97%",
     "time": 274,
     "timeDay": 174,
-    "timeWeek": 173,
+    "timeWeek": 174,
     "timeMonth": 183,
     "timeYear": 274,
     "dailyMinutesDown": {
@@ -233,7 +233,7 @@
       "2026-12-16": 20,
       "2026-12-17": 84,
       "2026-12-18": 84,
-      "2026-12-19": 22
+      "2026-12-19": 21
     }
   }
 ]
