@@ -4,17 +4,17 @@
     "url": "https://app.threatvec.com/healthz",
     "icon": "https://icons.duckduckgo.com/ip3/app.threatvec.com.ico",
     "slug": "threat-vec-platform",
-    "status": "down",
+    "status": "up",
     "uptime": "99.41%",
-    "uptimeDay": "64.13%",
-    "uptimeWeek": "80.58%",
+    "uptimeDay": "64.08%",
+    "uptimeWeek": "80.57%",
     "uptimeMonth": "95.53%",
     "uptimeYear": "99.41%",
-    "time": 1717,
-    "timeDay": 947,
-    "timeWeek": 912,
-    "timeMonth": 909,
-    "timeYear": 1717,
+    "time": 1716,
+    "timeDay": 948,
+    "timeWeek": 913,
+    "timeMonth": 910,
+    "timeYear": 1716,
     "dailyMinutesDown": {
       "2026-12-15": 120,
       "2026-12-16": 314,
@@ -29,10 +29,10 @@
     "url": "https://app.threatvec.com/status",
     "icon": "https://icons.duckduckgo.com/ip3/app.threatvec.com.ico",
     "slug": "threat-vec-dashboard",
-    "status": "down",
+    "status": "up",
     "uptime": "99.11%",
-    "uptimeDay": "85.43%",
-    "uptimeWeek": "92.84%",
+    "uptimeDay": "85.39%",
+    "uptimeWeek": "92.83%",
     "uptimeMonth": "97.94%",
     "uptimeYear": "99.11%",
     "time": 494,
@@ -95,7 +95,7 @@
       "2026-12-17": 120,
       "2026-12-18": 131,
       "2026-12-19": 134,
-      "2026-12-20": 155
+      "2026-12-20": 156
     }
   },
   {
@@ -103,9 +103,9 @@
     "url": "https://app.threatvec.com/mcp/info",
     "icon": "https://icons.duckduckgo.com/ip3/app.threatvec.com.ico",
     "slug": "threat-vec-mcp-server",
-    "status": "down",
+    "status": "up",
     "uptime": "98.93%",
-    "uptimeDay": "87.45%",
+    "uptimeDay": "87.41%",
     "uptimeWeek": "93.94%",
     "uptimeMonth": "98.25%",
     "uptimeYear": "98.93%",
@@ -164,7 +164,7 @@
       "2026-12-17": 101,
       "2026-12-18": 108,
       "2026-12-19": 115,
-      "2026-12-20": 135
+      "2026-12-20": 136
     }
   },
   {
@@ -172,16 +172,16 @@
     "url": "https://app.threatvec.com/docs",
     "icon": "https://icons.duckduckgo.com/ip3/app.threatvec.com.ico",
     "slug": "threat-vec-api-docs",
-    "status": "down",
+    "status": "up",
     "uptime": "98.98%",
-    "uptimeDay": "89.46%",
-    "uptimeWeek": "95.05%",
+    "uptimeDay": "89.42%",
+    "uptimeWeek": "95.04%",
     "uptimeMonth": "98.56%",
     "uptimeYear": "98.98%",
     "time": 271,
     "timeDay": 165,
     "timeWeek": 174,
-    "timeMonth": 182,
+    "timeMonth": 181,
     "timeYear": 271,
     "dailyMinutesDown": {
       "2026-07-28": 130,
@@ -230,7 +230,7 @@
       "2026-12-17": 84,
       "2026-12-18": 84,
       "2026-12-19": 95,
-      "2026-12-20": 116
+      "2026-12-20": 117
     }
   }
 ]
