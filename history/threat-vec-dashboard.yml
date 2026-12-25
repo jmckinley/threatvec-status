@@ -1,7 +1,7 @@
 url: https://app.threatvec.com/status
-status: down
-code: 0
-responseTime: 0
-lastUpdated: 2026-12-25T04:47:13.153Z
+status: up
+code: 200
+responseTime: 240
+lastUpdated: 2026-12-25T04:57:45.557Z
 startTime: 2026-05-03T19:47:55.820Z
 generator: Upptime <https://github.com/upptime/upptime>
